@@ -1,0 +1,73 @@
+:root{
+  --bg:#0b0f14;
+  --panel:#0f1720;
+  --muted:#9aa5b1;
+  --accent:#7dd3fc;
+  --radius:12px;
+  --mono: "Fira Code", "Source Code Pro", monospace;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:linear-gradient(180deg,var(--bg),#071018);
+  color:#e6eef6;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  -webkit-font-smoothing:antialiased;
+  padding:28px;
+}
+
+/* header */
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  margin-bottom:20px;
+}
+.top h1{
+  font-family:var(--mono);
+  font-weight:700;
+  font-size:20px;
+  color:var(--accent);
+  margin:0;
+}
+.top nav a{
+  color:var(--muted);
+  text-decoration:none;
+  margin-left:12px;
+  font-size:14px;
+}
+
+/* container */
+.container{max-width:900px;margin:0 auto}
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.03);
+  padding:22px;
+  border-radius:var(--radius);
+  box-shadow: 0 6px 28px rgba(2,6,23,0.6);
+}
+.card h2{margin-top:0}
+.code{
+  font-family:var(--mono);
+  background:#04121a;
+  padding:12px;
+  border-radius:8px;
+  color:var(--accent);
+  overflow:auto;
+  margin:12px 0;
+}
+
+/* button */
+button{
+  background:transparent;
+  border:1px solid rgba(125,211,252,0.16);
+  color:var(--accent);
+  padding:8px 12px;
+  border-radius:10px;
+  cursor:pointer;
+  font-family:var(--mono);
+}
+button:hover{transform:translateY(-2px); transition:all .14s}
